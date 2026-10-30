@@ -6,7 +6,7 @@ Index of repositories for text transformation, transcription cleanup, and text p
 
 > **See also**: [Speech-Tech-Index](https://github.com/danielrosehill/Speech-Tech-Index) for STT engines, ASR models, and speech recognition tools. This index focuses on what happens *after* transcription — cleanup, reformatting, and transformation of text.
 
-*Last updated: 2026-03-25*
+**Last Updated:** October 2026
 
 ---
 
@@ -114,20 +114,10 @@ Voice note taking utility with cloud audio multimodal models for transcription a
 
 [![GitHub](https://img.shields.io/badge/GitHub-AI--Transcription--Notepad-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/AI-Transcription-Notepad)
 
-### Gemini-Audio-Transcriber
-File upload based multimodal transcription tool using Gemini
-
-[![GitHub](https://img.shields.io/badge/GitHub-Gemini--Audio--Transcriber-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Gemini-Audio-Transcriber)
-
 ### Gemini-Transcription-MCP
 MCP for Gemini multimodal audio transcription with built in post-processing
 
 [![GitHub](https://img.shields.io/badge/GitHub-Gemini--Transcription--MCP-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Gemini-Transcription-MCP)
-
-### Local-Multimodal-Transcriber
-Local transcription app with audio multimodal design
-
-[![GitHub](https://img.shields.io/badge/GitHub-Local--Multimodal--Transcriber-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Local-Multimodal-Transcriber)
 
 ### DVR-Transcriber
 Workflow workspace for importing recordings from a DVR and using AI for transcription
